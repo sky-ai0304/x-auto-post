@@ -1,6 +1,6 @@
 {
   "source": "SoSoValue / SoDEX Market Data API",
-  "generated_at_utc": "2026-12-06T04:14:43.633866+00:00",
+  "generated_at_utc": "2026-12-07T04:31:17.568636+00:00",
   "summary": {
     "symbol": "XRP",
     "country": "US",
@@ -148,13 +148,6 @@
       "total_value_traded": 29339441,
       "total_net_assets": 1237784383.92,
       "cum_net_inflow": 1797808182.34
-    },
-    {
-      "date": "2026-11-06",
-      "total_net_inflow": 0,
-      "total_value_traded": 22048300.88,
-      "total_net_assets": 1342955151.2,
-      "cum_net_inflow": 1808229752.65
     }
   ]
 }
