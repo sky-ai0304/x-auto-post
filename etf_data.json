@@ -1,21 +1,28 @@
 {
   "source": "SoSoValue / SoDEX Market Data API",
-  "generated_at_utc": "2026-12-10T11:30:30.387681+00:00",
+  "generated_at_utc": "2026-12-11T12:16:41.053929+00:00",
   "summary": {
     "symbol": "XRP",
     "country": "US",
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "daily_net_inflow_usd": 0.0,
-    "previous_day_net_inflow_usd": -17617229.16,
-    "daily_flow_change_usd": 17617229.16,
+    "previous_day_net_inflow_usd": 0.0,
+    "daily_flow_change_usd": 0.0,
     "seven_trading_day_net_inflow_usd": -31117678.259999998,
     "seven_trading_day_average_usd": -4445382.608571428,
     "cumulative_net_inflow_usd": 1756108843.32,
-    "total_net_assets_usd": 872027062.78,
-    "total_value_traded_usd": 22878982.5,
+    "total_net_assets_usd": 857871818.51,
+    "total_value_traded_usd": 16627889.7,
     "flow_direction": "flat"
   },
   "history": [
+    {
+      "date": "2026-12-10",
+      "total_net_inflow": 0,
+      "total_value_traded": 16627889.7,
+      "total_net_assets": 857871818.51,
+      "cum_net_inflow": 1756108843.32
+    },
     {
       "date": "2026-12-09",
       "total_net_inflow": 0,
@@ -154,13 +161,6 @@
       "total_net_inflow": 0,
       "total_value_traded": 26582044.854,
       "total_net_assets": 1193490285.33,
-      "cum_net_inflow": 1790191791.34
-    },
-    {
-      "date": "2026-11-10",
-      "total_net_inflow": -7616391,
-      "total_value_traded": 37543914.92,
-      "total_net_assets": 1192912262.33,
       "cum_net_inflow": 1790191791.34
     }
   ]
