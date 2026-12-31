@@ -1,160 +1,160 @@
 {
   "source": "SoSoValue / SoDEX Market Data API",
-  "generated_at_utc": "2026-12-30T03:42:02.563092+00:00",
+  "generated_at_utc": "2026-12-31T03:49:56.271300+00:00",
   "summary": {
     "symbol": "XRP",
     "country": "US",
-    "date": "2026-12-28",
+    "date": "2026-12-29",
     "daily_net_inflow_usd": 0.0,
-    "previous_day_net_inflow_usd": 4436297.0,
-    "daily_flow_change_usd": -4436297.0,
+    "previous_day_net_inflow_usd": 0.0,
+    "daily_flow_change_usd": 0.0,
     "seven_trading_day_net_inflow_usd": 4436297.0,
     "seven_trading_day_average_usd": 633756.7142857143,
-    "cumulative_net_inflow_usd": 1755547208.32,
-    "total_net_assets_usd": 825627751.1,
-    "total_value_traded_usd": 17353823.1,
+    "cumulative_net_inflow_usd": 1761461405.77,
+    "total_net_assets_usd": 807772617.16,
+    "total_value_traded_usd": 10594053.43,
     "flow_direction": "flat"
   },
   "history": [
+    {
+      "date": "2026-12-29",
+      "total_net_inflow": 0,
+      "total_value_traded": 10594053.43,
+      "total_net_assets": 807772617.16,
+      "cum_net_inflow": 1761461405.77
+    },
     {
       "date": "2026-12-28",
       "total_net_inflow": 0,
       "total_value_traded": 17353823.1,
       "total_net_assets": 825627751.1,
-      "cum_net_inflow": 1755547208.32
+      "cum_net_inflow": 1761461405.77
     },
     {
       "date": "2026-12-24",
       "total_net_inflow": 4436297,
       "total_value_traded": 27012830.74,
       "total_net_assets": 859665595.6700001,
-      "cum_net_inflow": 1755547208.32
+      "cum_net_inflow": 1761461405.77
     },
     {
       "date": "2026-12-23",
       "total_net_inflow": 0,
       "total_value_traded": 13527366.93,
       "total_net_assets": 829420820.45,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-22",
       "total_net_inflow": 0,
       "total_value_traded": 14539036.66,
       "total_net_assets": 812964903.8199999,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-21",
       "total_net_inflow": 0,
       "total_value_traded": 14374677.36,
       "total_net_assets": 803659238.85,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-18",
       "total_net_inflow": 0,
       "total_value_traded": 10978706.08,
       "total_net_assets": 827373653.36,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-17",
       "total_net_inflow": 0,
       "total_value_traded": 19908613.7,
       "total_net_assets": 844891848.48,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-16",
       "total_net_inflow": 0,
       "total_value_traded": 13725783.1,
       "total_net_assets": 785258092.72,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-15",
       "total_net_inflow": 0,
       "total_value_traded": 12128978.8,
       "total_net_assets": 811096608.09,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-14",
       "total_net_inflow": -4997932,
       "total_value_traded": 11314500.4,
       "total_net_assets": 820848716.39,
-      "cum_net_inflow": 1751110911.32
+      "cum_net_inflow": 1757025108.77
     },
     {
       "date": "2026-12-11",
       "total_net_inflow": 0,
       "total_value_traded": 13477852.53,
       "total_net_assets": 831097813.3,
-      "cum_net_inflow": 1756108843.32
+      "cum_net_inflow": 1762023040.77
     },
     {
       "date": "2026-12-10",
       "total_net_inflow": 0,
       "total_value_traded": 16627889.7,
       "total_net_assets": 857871818.51,
-      "cum_net_inflow": 1756108843.32
+      "cum_net_inflow": 1762023040.77
     },
     {
       "date": "2026-12-09",
       "total_net_inflow": 0,
       "total_value_traded": 22878982.5,
       "total_net_assets": 872027062.78,
-      "cum_net_inflow": 1756108843.32
+      "cum_net_inflow": 1762023040.77
     },
     {
       "date": "2026-12-08",
       "total_net_inflow": -17617229.16,
       "total_value_traded": 20400252.9,
       "total_net_assets": 858098733.57,
-      "cum_net_inflow": 1756108843.32
+      "cum_net_inflow": 1762023040.77
     },
     {
       "date": "2026-12-07",
       "total_net_inflow": -14074094.200000001,
       "total_value_traded": 95053061,
       "total_net_assets": 871621746.45,
-      "cum_net_inflow": 1773726072.48
+      "cum_net_inflow": 1779640269.93
     },
     {
       "date": "2026-12-04",
       "total_net_inflow": 0,
       "total_value_traded": 35849558.7,
       "total_net_assets": 862824756.33,
-      "cum_net_inflow": 1787800166.68
+      "cum_net_inflow": 1793714364.13
     },
     {
       "date": "2026-12-03",
       "total_net_inflow": 573645.1,
       "total_value_traded": 55396009,
       "total_net_assets": 956733459.36,
-      "cum_net_inflow": 1787800166.68
+      "cum_net_inflow": 1793714364.13
     },
     {
       "date": "2026-12-02",
       "total_net_inflow": 0,
       "total_value_traded": 19629682.66,
       "total_net_assets": 1054468740.27,
-      "cum_net_inflow": 1787226521.58
+      "cum_net_inflow": 1793140719.03
     },
     {
       "date": "2026-12-01",
       "total_net_inflow": 0,
       "total_value_traded": 21320897.23,
       "total_net_assets": 1074067079.9,
-      "cum_net_inflow": 1787226521.58
-    },
-    {
-      "date": "2026-11-30",
-      "total_net_inflow": 2254437,
-      "total_value_traded": 18504645.84,
-      "total_net_assets": 1036971192.81,
-      "cum_net_inflow": 1787226521.58
+      "cum_net_inflow": 1793140719.03
     }
   ]
 }
